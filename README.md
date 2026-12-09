@@ -1,166 +1,202 @@
-# 🚗 Car Price Prediction -- Exploratory Data Analysis
+# 🚗 Car Price Prediction – Exploratory Data Analysis (EDA)
 
-A Python-based data analysis project exploring a used-car dataset to
-understand the factors associated with car selling prices. This project
-currently focuses on data inspection, feature engineering, categorical
-encoding, and visual exploration.
+### 📊 A Data Analysis Project Using Python
 
-## 📌 Project Overview
+**Author:** Pratik Kohad
 
-The objective is to explore a used-car dataset and prepare relevant
-features for a future car-price prediction model.
+---
 
-The current notebook includes: - Loading and inspecting the dataset with
-**Pandas** and **NumPy** - Reviewing dataset dimensions, data types,
-summary statistics, and missing values - Selecting relevant columns for
-analysis - Creating a vehicle-age feature (`No\_year`) - Applying one-hot
-encoding to categorical variables - Exploring correlations and feature
-relationships - Visualizing relationships with pair plots and a
-correlation heatmap
+## 🎯 1. Project Overview
 
-> \*\*Project status:\*\* Exploratory Data Analysis (EDA) and preprocessing.
-> A trained prediction model and model evaluation are not included in
-> the current notebook yet.
+The objective of this project is to perform Exploratory Data Analysis (EDA) on a used-car dataset to understand the factors and patterns associated with car selling prices.
 
-## 📂 Repository Structure
+The analysis explores relationships between selling price and different car attributes, including manufacturing year, present price, kilometres driven, fuel type, seller type, transmission and previous ownership.
 
-``` text
-Car-Price-Prediction/
-│
-├── Car\_Price\_Prediction\_.ipynb   # EDA and preprocessing notebook
-├── car\_prediction\_data.csv       # Used-car dataset
-├── README.md                     # Project documentation
-├── requirements.txt              # Python dependencies
+This project focuses on data understanding, data cleaning, statistical analysis and visualization.
 
+## 💼 2. Business Problem
 
+Understanding used-car prices is important for both buyers and sellers.
 
-## 📊 Dataset Description
+The purpose of this analysis is to explore:
 
-The CSV file contains **301 records and 9 columns**.
+- How does present price relate to selling price?
+- How does the number of kilometres driven relate to selling price?
+- Does fuel type affect the distribution of selling prices?
+- How do transmission types differ in selling price?
+- How does manufacturing year relate to selling price?
+- What patterns can be identified through exploratory data analysis?
 
-Column            Description
+## 📂 3. Dataset Information
 
-\---
+**Dataset:** `car_prediction_data.csv`
 
-`Car\_Name`        Name/model of the car
-`Year`            Year of manufacture
-`Selling\_Price`   Selling price of the car
-`Present\_Price`   Present/ex-showroom price
-`Kms\_Driven`      Distance driven in kilometres
-`Fuel\_Type`       Fuel category
-`Seller\_Type`     Type of seller
-`Transmission`    Transmission category
-`Owner`           Previous-owner indicator
+| Property | Details |
+|---|---|
+| Original records | 301 |
+| Total columns | 9 |
+| Records after duplicate removal | 299 |
+| Missing values | 0 |
+| Duplicate records detected | 2 |
+| Unique car names | 98 |
 
-`Selling\_Price` is the natural target column for a future supervised
-learning model. The current notebook explores it but does not train a
-model.
+### Dataset Attributes
 
-## 🛠️ Tools \& Technologies
+| Column | Description |
+|---|---|
+| Car_Name | Name of the car |
+| Year | Manufacturing year |
+| Selling_Price | Selling price |
+| Present_Price | Present price |
+| Kms_Driven | Kilometres driven |
+| Fuel_Type | Fuel category |
+| Seller_Type | Dealer or Individual |
+| Transmission | Manual or Automatic |
+| Owner | Previous ownership information |
 
-* **Python** -- programming language
-* **Pandas** -- data loading and manipulation
-* **NumPy** -- numerical operations
-* **Matplotlib** -- data visualization
-* **Seaborn** -- statistical visualizations
-* **Google Colab** -- analysis environment
+## 🛠️ 4. Technologies Used
 
-## ⚙️ Steps Performed
+- 🐍 Python
+- 🐼 Pandas – Data manipulation and analysis
+- 🔢 NumPy – Numerical operations
+- 📊 Matplotlib – Data visualization
+- 🎨 Seaborn – Statistical visualization
 
-### 1\. Data Loading and Inspection
+## 🔍 5. Project Workflow
 
-Loaded the CSV dataset and examined sample records, dimensions, column
-types, descriptive statistics, and missing-value counts.
+### Step 1: Data Loading and Understanding
+- Imported the required Python libraries.
+- Loaded the CSV dataset using Pandas.
+- Examined the first eight records.
+- Checked dataset shape, rows, columns and data types.
+- Used `info()` and `describe()` for understanding the dataset.
 
-### 2\. Feature Selection
+### Step 2: Data Cleaning
+- Checked missing values using `isnull().sum()`.
+- Calculated missing-value percentages.
+- Identified duplicate records.
+- Displayed duplicate rows.
+- Removed duplicate records using `drop_duplicates()`.
 
-Selected the following fields for the analysis:
+### Step 3: Categorical Data Analysis
+Used `value_counts()` to understand the distribution of:
+- Fuel Type
+- Seller Type
+- Transmission
+- Previous Owners
 
-`Year`, `Selling\_Price`, `Present\_Price`, `Kms\_Driven`, `Fuel\_Type`,
-`Seller\_Type`, `Transmission`, and `Owner`.
+### Step 4: Data Visualization
 
-### 3\. Feature Engineering
+Created different visualizations to understand the dataset.
 
-Created a `No\_year` feature by subtracting the manufacturing year from a
-reference year:
+| Visualization | Analysis |
+|---|---|
+| Countplot | Fuel type distribution |
+| Countplot | Seller type distribution |
+| Countplot | Manual vs Automatic cars |
+| Countplot | Previous owner distribution |
+| Barplot | Average selling price by fuel type |
+| Barplot | Average selling price by transmission |
+| Histogram | Selling price distribution |
+| Histogram | Present price distribution |
+| Histogram | Kilometres driven distribution |
+| Boxplot | Selling price outlier analysis |
+| Boxplot | Selling price by fuel type |
+| Boxplot | Selling price by transmission |
+| Boxplot | Selling price by seller type |
+| Scatterplot | Selling price vs present price |
+| Scatterplot | Selling price vs kilometres driven |
+| Scatterplot | Selling price vs manufacturing year |
+| Line chart | Average selling price by manufacturing year |
+| Correlation heatmap | Relationships between numerical variables |
 
-``` python
-final\_dataset\["No\_year"] = 2021 - final\_dataset\["Year"]
+## 📈 6. Key Analysis Areas
+
+### Univariate Analysis
+Understanding individual variables through frequency distributions, value counts, countplots and histograms.
+
+### Bivariate Analysis
+Exploring relationships between two variables using barplots, scatterplots and boxplots.
+
+### Multivariate Analysis
+Using a numerical correlation matrix and heatmap to examine relationships among numerical variables.
+
+### Trend Analysis
+Grouping selling prices by manufacturing year to observe year-wise average selling-price patterns.
+
+## 💡 7. Key Observations
+
+Based on the original dataset:
+
+- The dataset contains 301 records and 9 columns.
+- No missing values were identified.
+- Two duplicate records were detected and removed.
+- Petrol is the most frequent fuel category, with 239 records.
+- Dealer is the most frequent seller category, with 195 records.
+- Manual transmission is the most frequent transmission category, with 261 records.
+- Present price and selling price show a strong positive correlation in the dataset.
+
+*These observations are descriptive and should not be interpreted as proof of causation.*
+
+## ▶️ 8. How to Run This Project
+
+**Step 1:** Clone the repository.
+
+```bash
+git clone https://github.com/Pratikkohad1999/Car-Price-Prediction.git
 ```
 
-**Note:** The notebook currently uses 2021 as a fixed reference year.
-Update this reference year before using the feature for a current
-analysis or prediction workflow.
+**Step 2:** Open the project folder.
 
-### 4\. Categorical Encoding
-
-Applied one-hot encoding to categorical columns using:
-
-``` python
-final\_dataset = pd.get\_dummies(final\_dataset, drop\_first=True)
-```
-
-### 5\. Exploratory Data Analysis
-
-Explored numerical correlations and feature relationships using a pair
-plot and correlation heatmap.
-
-## ▶️ How to Run the Project
-
-1. Clone the repository:
-
-``` bash
-git clone https://github.com/YOUR-USERNAME/Car-Price-Prediction.git
-```
-
-2. Move into the project folder:
-
-``` bash
+```bash
 cd Car-Price-Prediction
 ```
 
-3. Install dependencies:
+**Step 3:** Install the required libraries.
 
-``` bash
-pip install -r requirements.txt
+```bash
+pip install pandas numpy matplotlib seaborn jupyter
 ```
 
-4. Launch Jupyter Notebook:
+**Step 4:** Start Jupyter Notebook.
 
-``` bash
+```bash
 jupyter notebook
 ```
 
-5. Open `Car\_Price\_Prediction\_.ipynb` and run the cells in order.
+**Step 5:** Open the notebook:
 
-Make sure `car\_prediction\_data.csv` is in the same folder as the
-notebook.
+`Car_Price_Prediction_final_(1).ipynb`
 
-## 📦 Requirements
+Run the notebook cells sequentially.
 
-The project uses the following Python packages:
+**Important:** Keep `car_prediction_data.csv` in the same folder as the notebook.
 
-``` text
-numpy
-pandas
-matplotlib
-seaborn
-Google colab
+## 📁 9. Repository Structure
+
+```text
+Car-Price-Prediction-EDA/
+│
+├── Car_Price_Prediction_final_(1).ipynb
+│
+├── car_prediction_data.csv
+│
+└── README.md
 ```
 
-## 🔍 Future Improvements
+## 👨‍💻 10. Author
 
-* \[ ] Improve data validation and missing-value handling.
-* \[ ] Review the fixed reference year used in the vehicle-age feature.
-* \[ ] Add further exploratory visualizations and insights.
-* \[ ] Split the data into training and testing sets.
-* \[ ] Train regression models such as Linear Regression, Decision
-Tree, and Random Forest.
-* \[ ] Evaluate models using MAE, MSE, RMSE, and R².
-* \[ ] Compare model performance and select an appropriate model.
-* \[ ] Build an interactive car-price prediction application using
-Streamlit.
+**Pratik Kohad**
 
+MSc Data Science
+
+Interested in Data Analytics, Python, SQL, Data Visualization and Exploratory Data Analysis.
+
+⭐ If you find this project useful, feel free to star the repository!
+
+---
+
+**Project Focus:** Data Cleaning | Exploratory Data Analysis | Statistical Analysis | Data Visualization
 ## 👨‍💻 Author
 
 **Praatik Kohadd**
