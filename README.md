@@ -2,7 +2,7 @@
 
 ### 📊 A Data Analysis Project Using Python
 
-**Author:** Pratik Kohad
+**Author:** Praatik Kohadd
 
 ---
 
@@ -184,16 +184,20 @@ Car-Price-Prediction-EDA/
 └── README.md
 ```
 
+
+
+---
+
 ## 👨‍💻 Author
 
 **Praatik Kohadd**
-MSc Data Science
-GitHub: https://github.com/Pratikkohad1999
-Interested in Data Analytics, Python, SQL, Data Visualization and Exploratory Data Analysis.
+- 💼 GitHub: [@Pratikkohad1999](https://github.com/Pratikkohad1999)
+- 🔗 LinkedIn: [@pratik-kohad-🇮🇳-ab865719a](linkedin.com/in/pratik-kohad-🇮🇳-ab865719a/)
 
-**Project Focus:** Data Cleaning | Exploratory Data Analysis | Statistical Analysis | Data Visualization
-\---
+---
 
-⭐ If you find this project useful, consider giving the repository a
-star!
+<div align="center">
 
+⭐ If you found this project useful, please give it a star! ⭐
+
+</div>
