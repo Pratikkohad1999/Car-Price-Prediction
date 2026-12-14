@@ -184,25 +184,14 @@ Car-Price-Prediction-EDA/
 └── README.md
 ```
 
-## 👨‍💻 10. Author
-
-**Pratik Kohad**
-
-MSc Data Science
-
-Interested in Data Analytics, Python, SQL, Data Visualization and Exploratory Data Analysis.
-
-⭐ If you find this project useful, feel free to star the repository!
-
----
-
-**Project Focus:** Data Cleaning | Exploratory Data Analysis | Statistical Analysis | Data Visualization
 ## 👨‍💻 Author
 
 **Praatik Kohadd**
-
+MSc Data Science
 GitHub: https://github.com/Pratikkohad1999
+Interested in Data Analytics, Python, SQL, Data Visualization and Exploratory Data Analysis.
 
+**Project Focus:** Data Cleaning | Exploratory Data Analysis | Statistical Analysis | Data Visualization
 \---
 
 ⭐ If you find this project useful, consider giving the repository a
